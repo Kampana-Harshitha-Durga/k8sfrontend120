@@ -9,3 +9,4 @@ Currently, two official plugins are available:
 "# k8sfrontendecommerce" 
 "# k8sfrontendecommerce" 
 "# k8sfrontend120" 
+"# k8sfrontend120" 
